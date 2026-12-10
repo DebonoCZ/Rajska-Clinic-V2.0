@@ -1295,3 +1295,44 @@ sedlo napříč prohlížeči.
 **Platí jen pro detail služby** — CSS je v embedu té šablony. Pokud se
 dvojité odrážky objeví i na jiných stránkách, přesunout blok do site head
 custom code.
+
+---
+
+# Specializace lékařů podle klientky (10. 12. 2026)
+
+Podklad: `podklady/klient/zmeny-na-web-2026-12-10.docx` (e-mail Romany
+Baluškové, 10. 12.). Důvod: „lidi rýpají, že u Natálky nebyla specializace
+na aplikaci botulotoxinu“.
+
+Přepsaná sekce **„Na klinice se věnuji:“** v poli `o-mne---delsi-text`
+u pěti lékařů. Bára Grillová už seznam měla přesně podle dokumentu,
+tam se nesahalo. Ostatní pole (bio, intro, Můj přístup) zůstala beze změny.
+
+| Lékař | Co přibylo |
+|---|---|
+| Lucie Rajská | mezoterapie, biorevitalizace (místo bioremodelace), mikrojehličková radiofrekvence |
+| Kryštof Kudláček | mikrojehličková radiofrekvence |
+| Zuzana Ťulpová | botulotoxin, výplně, laser, RF místo obecného „omlazení obličeje i těla“ |
+| Marie Efanová | botulotoxin, výplně, mikrojehličková radiofrekvence |
+| Natália Havlíček | botulotoxin, výplně, laser, RF (dřív jen obecně „estetická dermatologie“) |
+
+Opraveno při té příležitosti: u Natálie Havlíček bylo v dlouhém textu
+mužské „Jsem lékař… rád kombinuji“, zbytek profilu je v ženském rodě →
+sjednoceno. U Zuzany Ťulpové „V Rajska Clinic“ → „V Rajská Clinic“.
+
+## Nedořešené, čeká na rozhodnutí klientky
+
+Dokument popisuje specializace, ale **neodpovídá poli Odborníci u služeb**.
+V září klientka výslovně nechala Natálku odebrat z botulotoxinu, výplní,
+preventivní i dětské dermatologie — teď je má v seznamu specializací.
+Rozdíly:
+
+- Natália Havlíček chybí u: Botulotoxin, Výplně, Mezoterapie a
+  mikrojehličkování, Preventivní dermatologie, Dětská dermatologie
+- Lucie Rajská chybí u: Mezoterapie a mikrojehličkování
+
+Nic z toho nebylo měněno, protože by to obrátilo starší výslovný pokyn.
+
+Dál visí: členka týmu **Anna Barvová** (zdravotní sestra, nová sestřička
+z připomínek ze září) je v CMS pořád jako **draft** a nikdy nebyla
+publikovaná.
